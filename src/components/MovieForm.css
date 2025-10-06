@@ -1,0 +1,33 @@
+form {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #343a40;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+form label {
+  font-weight: 500;
+  color: #343a40;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+form button {
+  background-color: #343a40;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+form button:hover {
+  background-color: #ffc107;
+  color: #343a40;
+}
